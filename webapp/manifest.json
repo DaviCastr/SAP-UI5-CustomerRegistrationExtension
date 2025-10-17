@@ -1,0 +1,105 @@
+{
+    "_version": "1.1.0",
+    "sap.app": {
+        "_version": "1.1.0",
+        "id": "apps.dflc.customerregistration.YY1_CSTREX_DFLC",
+        "type": "application",
+        "applicationVersion": {
+            "version": "1.0"
+        },
+        "i18n": {
+            "bundleUrl": "i18n/i18n.properties",
+            "supportedLocales": [
+                ""
+            ]
+        },
+        "title": "{{appTitle}}",
+        "dataSources": {
+            "mainService": {
+                "uri": "/sap/opu/odata/sap/Y1_SALES_MONITOR_EXT_DFLC_SRV/",
+                "type": "OData",
+                "settings": {
+                    "annotations": [],
+                    "localUri": "localService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            }
+        },
+        "sourceTemplate": {
+            "id": "@sap/ux-app-migrator:extension",
+            "version": "1.19.1",
+            "toolsId": "9d12d2b3-b93b-458e-bd93-a1dcfd7d8d07"
+        }
+    },
+    "sap.ui": {
+        "_version": "1.1.0",
+        "technology": "UI5",
+        "icons": {
+            "icon": "",
+            "favIcon": ""
+        },
+        "deviceTypes": {
+            "desktop": true,
+            "tablet": true,
+            "phone": true
+        },
+        "supportedThemes": [
+            ""
+        ]
+    },
+    "sap.ui5": {
+        "_version": "1.1.0",
+        "dependencies": {
+            "minUI5Version": "1.141.1"
+        },
+        "contentDensities": {
+            "compact": true,
+            "cozy": true
+        },
+        "models": {
+            "i18n": {
+                "type": "sap.ui.model.resource.ResourceModel",
+                "settings": {
+                    "bundleName": "apps.dflc.customerregistration.YY1_CSTREX_DFLC.i18n.i18n",
+                    "supportedLocales": [
+                        ""
+                    ]
+                }
+            }
+        },
+        "extends": {
+            "component": "apps.dflc.customerregistration",
+            "extensions": {
+                "sap.ui.viewExtensions": {
+                    "apps.dflc.customerregistration.view.Worklist": {
+                        "ExtWorklistTable": {
+                            "className": "sap.ui.core.Fragment",
+                            "fragmentName": "apps.dflc.customerregistration.YY1_CSTREX_DFLC.view.Worklist_ExtWorklistTableCustom",
+                            "type": "XML"
+                        },
+                        "ExtWorklistTablePanel": {
+                            "className": "sap.ui.core.Fragment",
+                            "fragmentName": "apps.dflc.customerregistration.YY1_CSTREX_DFLC.view.Worklist_ExtWorklistTablePanelCustom",
+                            "type": "XML"
+                        }
+                    }
+                },
+                "sap.ui.viewReplacements": {
+                    "apps.dflc.customerregistration.view.Object": {
+                        "viewName": "apps.dflc.customerregistration.YY1_CSTREX_DFLC.view.ObjectCustom",
+                        "type": "XML"
+                    }
+                },
+                "sap.ui.controllerReplacements": {
+                    "apps.dflc.customerregistration.controller.Worklist": {
+                        "controllerName": "apps.dflc.customerregistration.YY1_CSTREX_DFLC.controller.WorklistCustom"
+                    }
+                }
+            }
+        }
+    },
+    "contentDensities": {
+        "compact": true,
+        "cozy": true
+    }
+}

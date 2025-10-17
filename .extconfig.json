@@ -1,0 +1,59 @@
+{
+    "controllers": {
+        "App": "YY1_CSTRJS_DFLC%2fcontroller%2fApp.controller.js",
+        "Create": "YY1_CSTRJS_DFLC%2fcontroller%2fCreate.controller.js",
+        "NotFound": "YY1_CSTRJS_DFLC%2fcontroller%2fNotFound.controller.js",
+        "Object": "YY1_CSTRJS_DFLC%2fcontroller%2fObject.controller.js",
+        "Worklist": "YY1_CSTRJS_DFLC%2fcontroller%2fWorklist.controller.js"
+    },
+    "views": {
+        "App": "YY1_CSTRJS_DFLC%2fview%2fApp.view.xml",
+        "Create": "YY1_CSTRJS_DFLC%2fview%2fCreate.view.xml",
+        "NotFound": "YY1_CSTRJS_DFLC%2fview%2fNotFound.view.xml",
+        "Object": "YY1_CSTRJS_DFLC%2fview%2fObject.view.xml",
+        "ObjectNotFound": "YY1_CSTRJS_DFLC%2fview%2fObjectNotFound.view.xml",
+        "Worklist": "YY1_CSTRJS_DFLC%2fview%2fWorklist.view.xml"
+    },
+    "fragments": {
+        "Attachments": "YY1_CSTRJS_DFLC%2fview%2fAttachments.fragment.xml",
+        "MessagePopover": "YY1_CSTRJS_DFLC%2fview%2fMessagePopover.fragment.xml",
+        "Sales": "YY1_CSTRJS_DFLC%2fview%2fSales.fragment.xml"
+    },
+    "type": "abaprep",
+    "shouldLinkComponentToManifest": false,
+    "component": "YY1_CSTRJS_DFLC%2fComponent.js",
+    "manifest": "YY1_CSTRJS_DFLC%2fmanifest.json",
+    "minUI5Version": "1.141.1",
+    "system": {
+        "name": "NPL",
+        "description": "MiniSAP",
+        "proxyUrlPrefix": "/destinations/NPL",
+        "path": "/sap/bc/adt",
+        "url": "/destinations/NPL/sap/bc/adt",
+        "wattUsage": "dev_abap",
+        "systemId": "NPL",
+        "entryPath": "/sap/bc/adt",
+        "sapClient": "001",
+        "additionalData": []
+    },
+    "discoveryStatus": {
+        "csrfToken": "tBo5__sbx_3fDPBdTE76Rw==",
+        "transports": "/destinations/NPL/sap/bc/adt/cts/transports",
+        "transportchecks": "/destinations/NPL/sap/bc/adt/cts/transportchecks",
+        "filestore_ui5_bsp": "/destinations/NPL/sap/bc/adt/filestore/ui5-bsp/objects",
+        "search": "/destinations/NPL/sap/bc/adt/repository/informationsystem/search",
+        "ato_settings": "/destinations/NPL/sap/bc/adt/ato/settings",
+        "ui5_rt_version": "/destinations/NPL/sap/bc/adt/filestore/ui5-bsp/ui5-rt-version",
+        "description": "MiniSAP",
+        "proxyUrlPrefix": "/destinations/NPL"
+    },
+    "BSPName": "YY1_CSTRJS_DFLC",
+    "namespace": "apps.dflc.customerregistration",
+    "resourceBundle": {
+        "bundleUrl": "i18n/i18n.properties",
+        "supportedLocales": [
+            ""
+        ]
+    },
+    "parentResourceRootUrl": "/destinations/NPL/sap/bc/ui5_ui5/sap/YY1_CSTRJS_DFLC"
+}

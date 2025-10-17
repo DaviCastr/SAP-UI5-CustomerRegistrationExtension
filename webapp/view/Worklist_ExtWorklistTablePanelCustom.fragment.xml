@@ -1,0 +1,4 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core" xmlns="sap.m" xmlns:mvc="sap.ui.core.mvc" xmlns:semantic="sap.f.semantic">
+	<!-- This extension point can be used to add fields to OverflowToolbar -->
+	<Button xmlns="sap.m" id="_IDGenButton_clone" type="Emphasized" text="{i18n>btnExtendedRead}" press=".onPressExtendedRead"/> 
+</core:FragmentDefinition>

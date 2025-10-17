@@ -1,0 +1,63 @@
+<mvc:View controllerName="apps.dflc.customerregistration.controller.Object" height="100%" xmlns:f="sap.ui.layout.form"
+	xmlns:core="sap.ui.core" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m">
+	<Page id="detalhesVendaPage" busy="{objectView>/busy}" busyIndicatorDelay="{objectView>/delay}" title="{CustomerName}" showNavButton="true"
+		navButtonPress="onNavBack">
+		<content>
+			<ObjectHeader title="{CustomerName}" backgroundDesign="Solid">
+				<attributes>
+					<ObjectAttribute title="{i18n>tablePhoneColumnTitle}" text="{Phone}"/>
+				</attributes>
+				<statuses>
+					<ObjectStatus title="{i18n>tableUnitNumberColumnTitle}" text="{UF}" state="Success"/>
+				</statuses>
+			</ObjectHeader>
+			<IconTabBar expanded="{device>/isNoPhone}" class="sapUiSmallMarginBottom sapUiResponsiveContentPadding">
+				<items>
+					<IconTabFilter text="{i18n>textInfo}" icon="sap-icon://hint">
+						<f:SimpleForm editable="true" layout="ResponsiveGridLayout" labelSpanXL="3" labelSpanL="3" labelSpanM="3" labelSpanS="12"
+							adjustLabelSpan="false" emptySpanXL="4" emptySpanL="4" emptySpanM="4" emptySpanS="0" columnsXL="1" columnsL="1" columnsM="1"
+							singleContainerFullSize="false">
+							<Label text="{i18n>tableCodeColumnTitle}"/>
+							<Text text="{CustomerID}"/>
+							<Label text="{i18n>tableNameColumnTitle}"/>
+							<Input value="{CustomerName}"/>
+							<Label text="{i18n>tablePhoneColumnTitle}"/>
+							<Input value="{Phone}"/>
+							<Label text="{i18n>tableUnitNumberColumnTitle}"/>
+							<Input value="{UF}" id="inpUf" showValueHelp="true" valueHelpRequest=".onValueHelpRequest"/>
+						</f:SimpleForm>
+					</IconTabFilter>
+					<IconTabFilter text="{i18n>titleSales}" icon="sap-icon://group">
+						<List growing="true" growingScrollToLoad="true" growingThreshold="20" id="SalesListCustomer" headerText="{i18n>headerTextSales}"
+							class="sapUiResponsiveMargin" width="auto"
+							items="{ path : 'sales', parameters:{ expand: 'customer' }, sorter: { path: 'CreationDate', descending: true } }">
+							<items>
+								<ObjectListItem title="{Description}" number="{NetValue}" numberState="{= ${NetValue} > 500 ? 'Error' : 'Success' }">
+									<attributes>
+										<ObjectAttribute text="{SaleID}"/>
+										<ObjectAttribute text="{CreationDate}"/>
+										<ObjectAttribute text="{customer/Email}"/>
+									</attributes>
+								</ObjectListItem>
+							</items>
+						</List>
+					</IconTabFilter>
+					<IconTabFilter text="{i18n>AttachmentsTitle}" icon="sap-icon://attachment">
+						<List headerText="{i18n>AttachmentsTitleList}" showSeparators="Inner"></List>
+					</IconTabFilter>
+					<IconTabFilter text="{i18n>notesTitle}" icon="sap-icon://notes">
+						<FeedInput/>
+					</IconTabFilter>
+				</items>
+			</IconTabBar>
+		</content>
+		<footer>
+			<OverflowToolbar>
+				<ToolbarSpacer/>
+				<Button type="Accept" text="{18n>btnChange}" press="onSave"/>
+				<Button type="Accept" text="{18n>btnSave}" press="onSaveTwo"/>
+				<Button type="Reject" text="{18n>btnCancel}" press="onCancel"/>
+			</OverflowToolbar>
+		</footer>
+	</Page>
+</mvc:View>

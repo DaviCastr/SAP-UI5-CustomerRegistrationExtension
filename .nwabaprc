@@ -1,0 +1,13 @@
+{
+    "base": "./dist",
+    "conn_userstrictssl": false,
+    "conn_server": "",
+    "conn_client": "001",
+    "conn_user": "",
+    "conn_password": "",
+    "abap_package": "Y1_CUSTOMER_REGISTR_EXT_DFLC",
+    "abap_bsp": "YY1_CSTREX_DFLC",
+    "abap_bsp_text": "Customer Registration Ext",
+    "abap_language": "EN",
+    "abap_transport": "NPLK900075"
+}
